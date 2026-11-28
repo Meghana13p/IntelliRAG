@@ -1,0 +1,26 @@
+.env
+.env.local
+*.log
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.venv/
+venv/
+# Reference and presentation materials
+reference_materials/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Environment variables
+.env
