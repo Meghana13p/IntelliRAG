@@ -619,7 +619,7 @@ This approach aims to make multi-hop question answering more structured, evidenc
 | Kosaraju Sarvani | 23BCE9680 |
 | Chiluvuri Sai Sri Vaishnavi | 23BCE9684 |
 | Bandreddi Yasasri Madhavi | 23BCE8658 |
-| Panidapu Meghana | 23BCE |
+| Panidapu Meghana | 23BCE8566 |
 
 ---
 
@@ -631,12 +631,6 @@ We also acknowledge the developers and research communities behind FAISS, Huggin
 
 ---
 
-## 19. Repository
-
-**GitHub:** https://github.com/VaishnaviChiluvuri/IntelliRAG
-
----
-
-## 20. License
+## 19. License
 
 The licensing terms of this project should be specified by the repository owners. No license is assumed unless a corresponding LICENSE file is included in the repository.
